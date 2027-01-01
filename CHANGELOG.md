@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v1.6.7 (2027-01-01)
+
+### Bug Fixes
+
+- **deps**: Monthly nixpkgs flake.lock update (2027-01-01)
+  ([`c68d0a9`](https://github.com/bartei/nixos-cloud-images/commit/c68d0a9ffd3b2326f26148eb3cf8cfd20aca5463))
+
+
 ## v1.6.6 (2026-12-01)
 
 ### Bug Fixes
